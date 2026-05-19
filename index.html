@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gothseengar Foundation</title>
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+<style>
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+
+body{
+background:#f5f5f5;
+}
+
+
+
+
+/* NAVBAR */
+
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+background:#16a34a;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+color:white;
+}
+
+
+.logo img{
+width:60px;
+height:60px;
+border-radius:50%;
+}
+
+
+.nav-links{
+display:flex;
+list-style:none;
+}
+
+
+.nav-links li{
+position:relative;
+}
+
+
+.nav-links li a{
+color:white;
+text-decoration:none;
+padding:15px;
+display:block;
+font-weight:bold;
+}
+
+
+.nav-links li:hover{
+background:rgba(255,255,255,.2);
+}
+
+
+
+
+/* DROPDOWN */
+
+
+.dropdown-menu{
+display:none;
+position:absolute;
+top:100%;
+left:0;
+background:white;
+width:250px;
+list-style:none;
+box-shadow:0 0 10px rgba(0,0,0,.3);
+}
+
+
+.dropdown-menu li a{
+color:black;
+padding:12px;
+}
+
+
+.dropdown:hover .dropdown-menu{
+display:block;
+}
+
+
+
+
+/* CAROUSEL */
+
+
+.slider{
+position:relative;
+height:90vh;
+overflow:hidden;
+}
+
+
+.slides{
+display:flex;
+width:300%;
+animation:slide 12s infinite;
+}
+
+
+.slide{
+width:100%;
+}
+
+
+.slide img{
+width:100%;
+height:90vh;
+object-fit:cover;
+}
+
+
+@keyframes slide{
+
+
+0%{transform:translateX(0);}
+30%{transform:translateX(0);}
+35%{transform:translateX(-100%);}
+65%{transform:translateX(-100%);}
+70%{transform:translateX(-200%);}
+100%{transform:translateX(-200%);}
+
+
+}
+
+
+.hero-text{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+color:white;
+text-align:center;
+}
+
+
+.hero-text h1{
+font-size:50px;
+}
+
+
+.hero-text p{
+margin:20px;
+font-size:20px;
+}
+
+
+.hero-text button{
+padding:12px 30px;
+background:#16a34a;
+border:none;
+color:white;
+font-size:18px;
+cursor:pointer;
+border-radius:5px;
+}
+
+
+
+
+/* ABOUT */
+
+
+.about{
+padding:70px;
+text-align:center;
+background:white;
+}
+
+
+.about h1{
+margin-bottom:20px;
+}
+
+
+
+
+/* PROJECTS */
+
+
+.projects{
+padding:50px;
+}
+
+
+.cards{
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+
+.card{
+background:white;
+width:300px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+text-align:center;
+transition:.5s;
+}
+
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+
+
+
+/* FOOTER */
+
+
+footer{
+background:#222;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+
+
+
+/* MOBILE */
+
+
+@media(max-width:768px){
+
+
+.navbar{
+flex-direction:column;
+}
+
+
+.nav-links{
+flex-direction:column;
+width:100%;
+}
+
+
+.hero-text h1{
+font-size:30px;
+}
+
+
+}
+
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+
+
+<nav class="navbar">
+
+
+<div class="logo">
+<img src="logo.jpg" alt="Logo">
+<h2>Gothseengar Foundation</h2>
+</div>
+
+
+<ul class="nav-links">
+
+
+<li>
+<a href="#">Home</a>
+</li>
+
+
+<li class="dropdown">
+
+
+<a href="#">
+About
+<i class="fa fa-caret-down"></i>
+</a>
+
+
+<ul class="dropdown-menu">
+
+
+<li>
+<a href="#">Board of Director</a>
+</li>
+
+
+<li>
+<a href="#">Policies & Procedures</a>
+</li>
+
+
+</ul>
+
+
+</li>
+
+
+<li>
+<a href="#">Program</a>
+</li>
+
+
+<li>
+<a href="#">Geographical Coverage</a>
+</li>
+
+
+<li class="dropdown">
+
+
+<a href="#">
+Projects
+<i class="fa fa-caret-down"></i>
+</a>
+
+
+<ul class="dropdown-menu">
+
+
+<li><a href="#">CLADIR Project</a></li>
+<li><a href="#">EIE Project</a></li>
+<li><a href="#">EQUIP Project</a></li>
+<li><a href="#">EWAM Project</a></li>
+<li><a href="#">GRASP Project</a></li>
+<li><a href="#">SALP Project</a></li>
+<li><a href="#">PASAP Project</a></li>
+<li><a href="#">WRL Project</a></li>
+<li><a href="#">Sustainable Project</a></li>
+
+
+</ul>
+
+
+</li>
+
+
+<li>
+<a href="#">Career</a>
+</li>
+
+
+<li>
+<a href="#">Contact Us</a>
+</li>
+
+
+</ul>
+
+
+</nav>
+
+
+
+
+<!-- IMAGE CAROUSEL -->
+
+
+<section class="slider">
+
+
+<div class="slides">
+
+
+<div class="slide">
+<img src=";">
+</div>
+
+
+<div class="slide">
+    <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952";">
+</div>
+
+
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978">
+</div>
+
+
+</div>
+
+
+<div class="hero-text">
+
+
+<h1>Welcome To Gothseengar Foundation</h1>
+
+
+<p>
+Working for community development and social welfare
+</p>
+
+
+<button>
+Read More
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- ABOUT -->
+
+
+<section class="about">
+
+
+<h1>About Us</h1>
+
+
+<p>
+
+
+Gothseengar Foundation is committed to community development, education, social welfare, and sustainable initiatives.
+
+
+</p>
+
+
+</section>
+
+
+<!-- PROJECTS SECTION START -->
+
+
+<style>
+
+
+/* PROJECTS */
+
+
+.projects{
+padding:80px 8%;
+background:#f7f7f7;
+}
+
+
+.project-title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#15963a;
+}
+
+
+.project-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+}
+
+
+.project-card{
+background:#fff;
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.07);
+transition:.3s;
+}
+
+
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+
+.project-card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+
+.project-content{
+padding:30px;
+}
+
+
+.project-content h3{
+margin-bottom:15px;
+font-size:24px;
+}
+
+
+.project-content p{
+color:#555;
+line-height:1.8;
+margin-bottom:20px;
+}
+
+
+.read-more{
+color:#15963a;
+font-weight:bold;
+text-decoration:none;
+}
+
+
+.read-more:hover{
+text-decoration:underline;
+}
+
+
+</style>
+
+
+
+
+<section class="projects">
+
+
+<h1 class="project-title">
+Our Projects
+</h1>
+
+
+<div class="project-grid">
+
+
+<div class="project-card">
+
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55e?w=1000">
+
+
+<div class="project-content">
+
+
+<h3>CLADIR Project</h3>
+
+
+<p>
+Community development initiatives and social welfare activities.
+</p>
+
+
+<a href="#" class="read-more">
+Read More →
+</a>
+
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="project-card">
+
+
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=1000">
+
+
+<div class="project-content">
+
+
+<h3>EIE Project</h3>
+
+
+<p>
+Education improvement and learning support programs.
+</p>
+
+
+<a href="#" class="read-more">
+Read More →
+</a>
+
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="project-card">
+
+
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1000">
+
+
+<div class="project-content">
+
+
+<h3>GRASP Project</h3>
+
+
+<p>
+Growth, sustainability and community support initiatives.
+</p>
+
+
+<a href="#" class="read-more">
+Read More →
+</a>
+
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="project-card">
+
+
+<img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=1000">
+
+
+<div class="project-content">
+
+
+<h3>Sustainable Project</h3>
+
+
+<p>
+Long-term sustainable development and welfare projects.
+</p>
+
+
+<a href="#" class="read-more">
+Read More →
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+<!-- PROJECTS SECTION END -->
+
+
+<footer>
+
+
+<h2>Gothseengar Foundation</h2>
+
+
+<br>
+
+
+<p>Email : info@gsf.org.pk</p>
+
+
+<p>Phone : +92 XXXXXXXX</p>
+
+
+<br>
+
+
+<p>© 2026 All Rights Reserved</p>
+
+
+</footer>
+
+
+</body>
+</html>
+
